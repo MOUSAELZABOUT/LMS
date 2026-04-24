@@ -49,5 +49,8 @@ class CategorySeeder extends Seeder
         foreach ($categories as $category) {
             Category::create($category);
         }
+
+        // Add additional random categories using the factory
+        Category::factory()->count(3)->create();
     }
 }

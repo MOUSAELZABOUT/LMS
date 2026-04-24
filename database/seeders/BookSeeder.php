@@ -71,5 +71,8 @@ class BookSeeder extends Seeder
         foreach ($books as $book) {
             Book::create($book);
         }
+
+        // Add additional random books using the factory
+        Book::factory()->count(10)->create();
     }
 }

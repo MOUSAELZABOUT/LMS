@@ -2,6 +2,8 @@
 
 namespace Database\Seeders;
 
+use App\Models\Book;
+use App\Models\Category;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
@@ -20,5 +22,8 @@ class DatabaseSeeder extends Seeder
             CategorySeeder::class,
             BookSeeder::class,
         ]);
+
+        Category::factory()->count(5)->create();
+        Book::factory()->count(10)->create();
     }
 }
